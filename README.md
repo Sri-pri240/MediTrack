@@ -16,3 +16,4 @@ A modular, menu-driven Core Java application demonstrating OOP principles, Java 
 javac -d bin src/com/airtribe/meditrack/**/*.java src/com/airtribe/meditrack/*.java
 java -cp bin com.airtribe.meditrack.Main --loadData
 ```
+Submitted by Team MediTrack.
